@@ -54,10 +54,24 @@ My approach—often described as **"Unicorn Engineering"**—bridges the gap bet
 
 ---
 
-## 🔹 Education
+## 🎓 Education
 
-- **MSc & MCS, Computer Science** – University of Karachi / Virtual University of Pakistan  
-- **BSc, Math/Physics/Computer Science** – University of Karachi  
+**MS – Information Technology**
+
+SZABIST, Karachi | 2007 – 2010
+
+**MCS – Computer Science**
+
+University of Karachi | 2005 – 2006
+
+**BSc – Math, Physics & Computer Science**
+
+University of Karachi | 2002 – 2004
+
+**DIT – Diploma in Information Technology**
+
+NCR / SBTE | 2001
+
 
 ---
 
