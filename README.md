@@ -2,7 +2,7 @@
 
 **SaaS Architect | Product Owner | Unicorn Engineer** 📍 Karachi, Pakistan | ✉️ [ayaz@clevercertificates.com](mailto:ayaz@clevercertificates.com)
 
-🔗 [LinkedIn](https://linkedin.com/in/ayazashraf) | 💼 [Peerlist](https://peerlist.io/ayaz_ashraf) | 🏆 [Upwork](https://www.upwork.com/freelancers/ayazashraf) | ✍️ [Medium](https://medium.com/@ayazashrafbusiness)
+🔗 [LinkedIn](https://linkedin.com/in/ayaz-ashraf) | 💼 [Peerlist](https://peerlist.io/ayaz_ashraf) | 🏆 [Upwork](https://www.upwork.com/freelancers/ayazashraf) | ✍️ [Medium](https://medium.com/@ayazashrafbusiness)
 
 ---
 
