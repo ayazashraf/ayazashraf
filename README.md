@@ -14,7 +14,7 @@ My approach—often described as **"Unicorn Engineering"**—bridges the gap bet
 
 **Current Focus:** Lead Architect and Owner of **@Clever-Certificates**, a global SaaS platform I acquired after 6 years of technical leadership.
 
-**Technical Powerhouse:** I maintain an elite pace of innovation with over **1,200+** contributions in the last year alone.
+**Technical Powerhouse:** I maintain an elite pace of innovation with over **6,200+** contributions in the last year alone.
 
 **Global Impact:** I have delivered complex SaaS engines, payment orchestration systems, and real-time apps for founders across the **US, UK, and Australia**.
 
