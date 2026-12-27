@@ -81,7 +81,7 @@ NCR / SBTE | 2001
 
 | Platform | Link |
 | :--- | :--- |
-| **LinkedIn** | [@ayazashraf](https://linkedin.com/in/ayaz-ashraf) |
+| **LinkedIn** | [@ayaz-ashraf](https://linkedin.com/in/ayaz-ashraf) |
 | **Peerlist** | [@ayaz_ashraf](https://peerlist.io/ayaz_ashraf) |
 | **Medium** | [@ayazashrafbusiness](https://medium.com/@ayazashrafbusiness) |
 | **Upwork** | [Verified Profile](https://www.upwork.com/freelancers/ayazashraf) |
