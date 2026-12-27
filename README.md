@@ -20,7 +20,7 @@ My approach—often described as **"Unicorn Engineering"**—bridges the gap bet
 
 ### 🛡️ Proven Trust & Ownership
 
-* **From Architect to Owner:** In 2024, I successfully acquired **@Clever-Certificates**. This transition from lead consultant to owner defines my commitment to building long-term, viable product architectures.
+* **From Architect to Owner:** In 2023, I successfully acquired **@Clever-Certificates**. This transition from lead consultant to owner defines my commitment to building long-term, viable product architectures.
 * **Elite Professional Reputation:** I maintain a **100% Job Success Score** on Upwork as a **Top Rated Plus** consultant, specializing in high-stakes projects for international founders.
 * **Thought Leadership:** I write about the intersection of engineering and business. Read my featured article: ["From Freelance Developer to Product Owner: How I Acquired the Platform I Was Hired to Build"](https://medium.com/@ayazashrafbusiness/from-freelance-developer-to-product-owner-how-i-acquired-the-platform-i-was-hired-to-build-8988656779bd)
 
@@ -81,7 +81,7 @@ NCR / SBTE | 2001
 
 | Platform | Link |
 | :--- | :--- |
-| **LinkedIn** | [@ayazashraf](https://linkedin.com/in/ayazashraf) |
+| **LinkedIn** | [@ayazashraf](https://linkedin.com/in/ayaz-ashraf) |
 | **Peerlist** | [@ayaz_ashraf](https://peerlist.io/ayaz_ashraf) |
 | **Medium** | [@ayazashrafbusiness](https://medium.com/@ayazashrafbusiness) |
 | **Upwork** | [Verified Profile](https://www.upwork.com/freelancers/ayazashraf) |
