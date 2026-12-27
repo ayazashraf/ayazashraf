@@ -18,6 +18,8 @@ My approach—often described as **"Unicorn Engineering"**—bridges the gap bet
 
 **Global Impact:** I have delivered complex SaaS engines, payment orchestration systems, and real-time apps for founders across the **US, UK, and Australia**.
 
+**Work with me:** I help founders and businesses build SaaS products, integrate payment gateways, modernize older PHP applications and ship faster with AI coding agents like Claude Code. See my services, case studies and client reviews at **[foreigntree.com](https://www.foreigntree.com/)**.
+
 ### 🛡️ Proven Trust & Ownership
 
 * **From Architect to Owner:** In 2023, I successfully acquired **@Clever-Certificates**. This transition from lead consultant to owner defines my commitment to building long-term, viable product architectures.
