@@ -2,7 +2,7 @@
 
 **SaaS Architect | Product Owner | Unicorn Engineer** 📍 Karachi, Pakistan | ✉️ [ayaz@clevercertificates.com](mailto:ayaz@clevercertificates.com) | 🌐 [foreigntree.com](https://www.foreigntree.com/)
 
-🔗 [LinkedIn](https://linkedin.com/in/ayaz-ashraf) | 💼 [Peerlist](https://peerlist.io/ayaz_ashraf) | 🏆 [Upwork](https://www.upwork.com/freelancers/ayazashraf) | ✍️ [Medium](https://medium.com/@ayazashrafbusiness)
+🌐 **[foreigntree.com](https://www.foreigntree.com/)** | 🔗 [LinkedIn](https://linkedin.com/in/ayaz-ashraf) | 💼 [Peerlist](https://peerlist.io/ayaz_ashraf) | 🏆 [Upwork](https://www.upwork.com/freelancers/ayazashraf) | ✍️ [Medium](https://medium.com/@ayazashrafbusiness)
 
 ---
 
@@ -17,6 +17,8 @@ My approach—often described as **"Unicorn Engineering"**—bridges the gap bet
 **Technical Powerhouse:** I maintain an elite pace of innovation with over **6,000+** contributions in the last year alone.
 
 **Global Impact:** I have delivered complex SaaS engines, payment orchestration systems, and real-time apps for founders across the **US, UK, and Australia**.
+
+**Work with me:** I help founders and businesses build SaaS products, integrate payment gateways, modernize older PHP applications and ship faster with AI coding agents like Claude Code. See my services, case studies and client reviews at **[foreigntree.com](https://www.foreigntree.com/)**.
 
 **Work with me:** I help founders and businesses build SaaS products, integrate payment gateways, modernize older PHP applications and ship faster with AI coding agents like Claude Code. See my services, case studies and client reviews at **[foreigntree.com](https://www.foreigntree.com/)**.
 
@@ -83,6 +85,7 @@ NCR / SBTE | 2001
 
 | Platform | Link |
 | :--- | :--- |
+| **Website** | [foreigntree.com](https://www.foreigntree.com/) |
 | **LinkedIn** | [@ayaz-ashraf](https://linkedin.com/in/ayaz-ashraf) |
 | **Peerlist** | [@ayaz_ashraf](https://peerlist.io/ayaz_ashraf) |
 | **Medium** | [@ayazashrafbusiness](https://medium.com/@ayazashrafbusiness) |
